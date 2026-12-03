@@ -1,0 +1,41 @@
+{
+  "figure_key": "empirical_problems_imputation_gap_by_cell_decile",
+  "chart_type": "d3-lines",
+  "data_file": "imputation_gap_by_cell_decile.csv",
+  "title": "Imputation understates earnings more in higher-earning cells",
+  "description": "Percent difference between imputed and reported annual earnings of comparable workers, by earnings decile of the degree-by-field cell, with 95% confidence intervals",
+  "notes": "Note: The native wage sample of Borjas (2026), ACS 2012–2024 excluding 2020. Its 60 degree-by-field cells are ranked by average reported earnings and split into tenths of six cells. Workers with imputed and reported earnings are compared within the same cell and year, holding fixed what the Census Bureau matches donors on (occupation, sex, age, weeks, and hours worked), with person weights; standard errors clustered by cell.",
+  "source_name": "Author's analysis of U.S. Census Bureau American Community Survey data from IPUMS USA, 2012–2024.",
+  "text_status": "AI-drafted for author review",
+  "visualize": {
+    "custom-colors": {
+      "Imputed minus reported": "#0072B2",
+      "Lower bound": "#0072B2",
+      "Upper bound": "#0072B2"
+    },
+    "custom-area-fills": [
+      {
+        "from": "Lower bound",
+        "to": "Upper bound",
+        "color": "#0072B2",
+        "opacity": 0.2
+      }
+    ],
+    "lines": {
+      "Lower bound": {
+        "width": "style3",
+        "directLabel": false
+      },
+      "Upper bound": {
+        "width": "style3",
+        "directLabel": false
+      }
+    },
+    "custom-range-y": "-40,10",
+    "custom-ticks-y": "-40,-30,-20,-10,0,10",
+    "y-grid-format": "0",
+    "number-format": "0.0",
+    "label-colors": true
+  },
+  "published": false
+}

@@ -1,0 +1,30 @@
+{
+  "figure_key": "high_skilled_immigrants_native_employment_by_group",
+  "chart_type": "d3-lines",
+  "data_file": "native_employment_by_exposure_group.csv",
+  "title": "Native employment grew more in high-exposure degree cells than in low-exposure ones from 2012 to 2024",
+  "description": "Native-born private for-profit wage and salary workers aged 21–50 with a bachelor’s degree or higher, grouped by growth in the supply of temporary foreign workers in their degree-by-field cell; percent change since 2012",
+  "notes": "Note: Natives aged 21–50 with a bachelor’s degree or more, in private for-profit wage and salary jobs, employed in the survey week, not enrolled in school, working in the 50 states or DC, and earning at least $10,000 a year (2025 dollars, CPI-U), with no upper earnings limit. Exposure groups follow Borjas (2026), Figure 1: the 60 cells are sorted by the 2012–2024 change in his shock measure, with 20 cells in each group. Counts are weighted ACS estimates. 2020 data are omitted.",
+  "source_name": "IPUMS, 2012–2024 1-year American Community Survey microdata.",
+  "text_status": "Title: the author's. Description and notes: AI-drafted for author review",
+  "values_source": "output/tables/04_high_skilled_immigrants/01_native_employment_by_group.csv",
+  "visualize": {
+    "custom-colors": {
+      "High exposure": "#D55E00",
+      "Medium exposure": "#0072B2",
+      "Low exposure": "#000000",
+      "All groups": "#666666"
+    },
+    "lines": {
+      "All groups": {
+        "dash": "style3"
+      }
+    },
+    "custom-range-y": "0,60",
+    "custom-ticks-y": "0,10,20,30,40,50,60",
+    "y-grid-format": "0",
+    "number-format": "0.0",
+    "label-colors": true
+  },
+  "published": false
+}

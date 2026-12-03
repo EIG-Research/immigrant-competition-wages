@@ -1,0 +1,22 @@
+,Baseline (1),Current workers (2),Add nonprofit and government workers (3),Age × degree fixed effects (4),Drop allocated wages (5),No upper earnings filter (6),All corrections (7),All corrections as controls (8)
+_All 30 cells_,,,,,,,,
+**Supply shock**,−0.156,−0.120,−0.041,−0.119,−0.083,−0.113,0.030,0.012
+p-value,(<0.001),(<0.001),(0.348),(<0.001),(0.042),(<0.001),(0.466),(0.647)
+_Computer/IT field dropped (28 cells)_,,,,,,,,
+**Supply shock**,−0.151,−0.100,−0.027,−0.104,−0.072,−0.118,0.064,0.022
+p-value,(0.005),(0.052),(0.724),(0.028),(0.253),(0.022),(0.311),(0.644)
+_Observations dropped_,,,,,,,,
+Not employed last week,,✓,,,,,✓,
+Enrolled in school,,✓,,,,,✓,
+Nonprofit and government workers,✓,✓,,✓,✓,✓,✓,✓
+Allocated wages,,,,,✓,,✓,
+"Earnings above $590,000",✓,✓,✓,✓,✓,,,
+_Controls added_,,,,,,,,
+Weeks worked (6 categories),,,,,,,,✓
+Enrolled in school × degree level,,,,,,,,✓
+Wage allocated × degree level,,,,,,,,✓
+Age fixed effects,Age,Age,Age,Age × degree,Age,Age,Age × degree,Age × degree
+"First-stage F, all cells",77.6,79.0,64.4,77.6,78.4,77.8,80.0,77.8
+"First-stage F, computer/IT dropped",15.4,15.7,13.5,15.4,15.8,15.4,16.2,15.4
+**Observations**,"1,840,425","1,652,854","3,003,957","1,840,425","1,560,408","1,861,358","1,432,411","1,861,358"
+"**Observations, computer/IT dropped**","1,740,933","1,561,386","2,876,368","1,740,933","1,474,876","1,760,487","1,351,795","1,760,487"

@@ -1,0 +1,19 @@
+{
+  "figure_key": "high_skilled_immigrants_most_exposed_cells_earnings",
+  "chart_type": "tables",
+  "data_file": "most_exposed_cells_earnings.csv",
+  "title": "The natives most “exposed” to temporary foreign workers are among the highest paid",
+  "description": "The ten cells with the largest 2024 supply shock among the paper’s 60 degree × field cells (four degree levels × 15 fields) in Borjas (2026), and what native workers in them earn",
+  "notes": "Notes: Native-born wage and salary workers aged 21–50 in the private for-profit sector, employed in the survey week, not enrolled in school, working in the 50 states or DC, and earning at least $10,000 in annual wage and salary income (2025 dollars, CPI-U), with no upper earnings limit. Supply shock is the paper’s regressor: likely temporary foreign workers in the cell (non-citizen college graduates in wage and salary jobs who arrived at 18 or older, have been in the U.S. 10 years or less, are not enrolled, and are not married to a citizen) divided by the cell’s native wage and salary workers in 2010. Percentile and ratio compare the cell’s median to the earnings of all native workers in the same sample at every education level (n = 444,869).",
+  "source_name": "IPUMS, 2024 1-year American Community Survey microdata. Borjas (2026).",
+  "text_status": "Title: the author's. Description, notes, source, and row labels: AI-drafted for author review",
+  "values_source": "output/tables/04_high_skilled_immigrants/03_earnings_by_cell_2024.csv",
+  "column_formats": {
+    "Supply shock, 2024 (temporary foreign workers per 2010 native worker)": "bar column, number format 0.00",
+    "Median earnings": "$0,0",
+    "Percentile among all native workers aged 21–50": "ordinal (90th)",
+    "ratio_column": "0.0 followed by ×"
+  },
+  "bar_color": "#0072B2",
+  "published": false
+}

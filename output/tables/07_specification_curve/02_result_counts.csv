@@ -1,0 +1,7 @@
+cells,result,n
+30 cells (baseline),"Negative, p < 0.05",21
+30 cells (baseline),Not significant,102
+30 cells (baseline),"Positive, p < 0.05",4
+60 cells,"Negative, p < 0.05",2
+60 cells,Not significant,124
+60 cells,"Positive, p < 0.05",1

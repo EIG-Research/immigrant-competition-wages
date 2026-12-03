@@ -1,0 +1,8 @@
+cells,bootstrap_version,result,n
+30 cells (baseline),reestimated,Not significant,127
+30 cells (baseline),residualized,"Negative, p < 0.05",2
+30 cells (baseline),residualized,Not significant,116
+30 cells (baseline),residualized,"Positive, p < 0.05",9
+60 cells,reestimated,Not significant,127
+60 cells,residualized,Not significant,124
+60 cells,residualized,"Positive, p < 0.05",3

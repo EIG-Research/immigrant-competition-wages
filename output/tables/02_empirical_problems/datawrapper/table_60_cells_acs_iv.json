@@ -1,0 +1,13 @@
+{
+  "figure_key": "empirical_problems_table_60_cells_acs_iv",
+  "chart_type": "tables",
+  "data_file": "table_60_cells_acs_iv.csv",
+  "title": "With the ACS instrument, the 60-cell wage effect is significant only at the 10 percent level and loses significance under every correction",
+  "description": "Coefficient on the supply shock of temporary high-skill workers in regressions of native college graduates' log real annual earnings, 2012–2024 (ACS shift-share instrumental-variables), with p-values in parentheses",
+  "notes": "Note: All columns follow the 60-cell ACS shift-share instrumental-variables specification in Borjas (2026), Table 4, Panel A, row 1, except for the changes marked: native private for-profit wage and salary workers ages 21–50 with at least a bachelor's degree, earning $10,000–$590,000 (2025 dollars), ACS 2012–2024 excluding 2020. Two-step estimator: log earnings are first regressed on a male indicator and fixed effects for age, metro area of work, and degree level × field × year, with person weights; the cell-year effects are then regressed on the supply shock with year × degree level, year × field, and degree level × field fixed effects, weighted by the cell-year's summed person weights. The supply shock is likely temporary foreign high-skill workers in a degree level × field cell and year divided by the cell's native wage and salary employment in 2010. The ACS instrument allocates each birth country's likely temporary workers outside the cell to cells by 2009–2011 shares and divides by the cell's 2010 native workers. Column 3 adds native wage and salary workers at private nonprofits and in federal, state, and local government to the baseline; it is not part of the combined corrections in columns 7 and 8. Column 7 combines columns 2, 4, 5, and 6; column 8 enters the same corrections as first-step controls on the full sample instead. The second panel drops the 4 computer/IT cells (all degree levels) from the second step. p-values use standard errors clustered by cell. Borjas reports −0.108 for column 1; this replication gives −0.107.",
+  "source_name": "IPUMS, 2012–2024 1-year American Community Survey microdata. Borjas, NBER Working Paper 36014 (2026).",
+  "source_url": "https://usa.ipums.org/usa/",
+  "text_status": "AI-drafted for author review",
+  "values_source": "output/tables/02_empirical_problems/06_table_estimates.csv (60 cells, ACS shift-share IV)",
+  "published": false
+}

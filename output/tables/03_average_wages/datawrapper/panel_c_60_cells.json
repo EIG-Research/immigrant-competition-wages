@@ -1,0 +1,23 @@
+{
+  "figure_key": "panel_c_60_cells",
+  "chart_type": "d3-lines",
+  "data_file": "panel_c_60_cells.csv",
+  "title": "Panel C. Borjas's Figure 1B method, measured from 2009",
+  "description": "Change in mean log real annual earnings since 2009, × 100 (about percent), by exposure group",
+  "notes": "Note: Native private for-profit wage and salary workers ages 21–50 with at least a bachelor's degree, earning at least $10,000 (2025 dollars, CPI-U), place of work in the 50 states and DC or none, person weights. Mean log earnings of natives earning $10,000 to $590,000, minus the group's 2009 value. The paper's 60 education-field cells (four degree levels × 15 fields) are split into thirds of 20 by the 2012–2024 rise in temporary workers per native. There is no 2020 one-year ACS.",
+  "source_name": "Author's analysis of U.S. Census Bureau American Community Survey data from IPUMS USA, 2009–2024.",
+  "text_status": "AI-drafted for author review",
+  "values_source": "output/tables/03_average_wages/01_panels.csv (Panel C, 60 cells)",
+  "visualize": {
+    "custom-colors": {
+      "High exposure": "#D55E00",
+      "Medium exposure": "#0072B2",
+      "Low exposure": "#000000"
+    },
+    "custom-range-y": "-15,15",
+    "y-grid-format": "0",
+    "number-format": "0.0",
+    "label-colors": true
+  },
+  "published": false
+}

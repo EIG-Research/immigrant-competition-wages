@@ -1,0 +1,23 @@
+{
+  "figure_key": "panel_d_30_cells",
+  "chart_type": "d3-lines",
+  "data_file": "panel_d_30_cells.csv",
+  "title": "Panel D. With all corrections, measured from 2009",
+  "description": "Change in age- and degree-adjusted log real annual earnings since 2009, × 100 (about percent), by exposure group",
+  "notes": "Note: Native private for-profit wage and salary workers ages 21–50 with at least a bachelor's degree, earning at least $10,000 (2025 dollars, CPI-U), place of work in the 50 states and DC or none, person weights. All corrections: Adjusted for single year of age × degree level (log earnings regressed on group × year indicators with age × degree level fixed effects; each line is the group's year coefficients minus its base-year coefficient); natives earning more than $590,000 kept (the $10,000 floor stays); people enrolled in school, not employed in the survey week, or with Census-imputed wages dropped; earnings deflated by the chained CPI-U instead of the CPI-U (the $10,000 floor stays in CPI-U dollars). The paper's 30 bachelor's and master's cells (its baseline) are split into thirds of 10 by the 2012–2024 rise in temporary workers per native. There is no 2020 one-year ACS.",
+  "source_name": "Author's analysis of U.S. Census Bureau American Community Survey data from IPUMS USA, 2009–2024.",
+  "text_status": "AI-drafted for author review",
+  "values_source": "output/tables/03_average_wages/01_panels.csv (Panel D, 30 cells (baseline))",
+  "visualize": {
+    "custom-colors": {
+      "High exposure": "#D55E00",
+      "Medium exposure": "#0072B2",
+      "Low exposure": "#000000"
+    },
+    "custom-range-y": "-15,15",
+    "y-grid-format": "0",
+    "number-format": "0.0",
+    "label-colors": true
+  },
+  "published": false
+}
